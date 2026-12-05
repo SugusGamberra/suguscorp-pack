@@ -166,7 +166,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-enchantment-industry.pw.toml"
-hash = "5f76a8423c78c5f533329948c4690d3f3c77ae1e19e322b8ef22b39c8acf4555"
+hash = "7e718be2d1afafb6c62a9d9670ca497caf100e65315ac7979c1d6bd688e4768b"
 metafile = true
 
 [[files]]
