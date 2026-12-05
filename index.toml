@@ -16,9 +16,8 @@ hash = "16b7ba68b0de49eea2511bdb20d85ef694644e5e58d27865250d89c4c11e51f3"
 metafile = true
 
 [[files]]
-file = "mods/adorable-hamster-pets.pw.toml"
-hash = "fe96e8e6301f628baf25f34f5d47c659e59cd14a7b5fa1b5281971c346174caf"
-metafile = true
+file = "mods/adorablehamsterpets-3.7.0-1.20.1+forge.jar"
+hash = "4c555289a9fc039db54be509272602092c1cf76e84f64a56f3f05c2b03c5c4a3"
 
 [[files]]
 file = "mods/alexs-delight.pw.toml"
@@ -426,9 +425,8 @@ hash = "8ee3776430187fb4d69278e645e10fefb7fe7342caee0a5861479ce25956713a"
 metafile = true
 
 [[files]]
-file = "mods/manors-bounty.pw.toml"
-hash = "e28d6ff5ac6d9cc0cbaef70e038d81170d6487bfb3274fda3b8e43b49089eab9"
-metafile = true
+file = "mods/manors_bounty-0.3.3.2-forge-1.20.1.jar"
+hash = "f88ef6bdcad83cf7a289ca5c53fd6135a366395a0879faf01a6b84f95b71ecaf"
 
 [[files]]
 file = "mods/mermod-neoforge.pw.toml"
@@ -490,9 +488,8 @@ hash = "5ef885f9912ff6aa73db254b63a3cd22520f06261bc3c38e7c92f449806a9044"
 metafile = true
 
 [[files]]
-file = "mods/only-hammers-and-excavators.pw.toml"
-hash = "c7d01b0b60a440d65cdf66e3526d2a208e9319eeb9bcebf800caaee81024c7f2"
-metafile = true
+file = "mods/onlyhammersandexcavators-1.20.1-0.8.jar"
+hash = "2b2d52c7f3b977db0896e153598b59b82c3a04dd09f682e7fa71afc05726425a"
 
 [[files]]
 file = "mods/packet-fixer.pw.toml"
@@ -500,9 +497,8 @@ hash = "c1629f045dd324a286871a1d2503bb0cf22cdb8a354da2d07dc7cef3e9afcada"
 metafile = true
 
 [[files]]
-file = "mods/paladins-furniture.pw.toml"
-hash = "e299fa28a9293ce9d0f437eac7de4dd0a3525a66e0aa10f60a45932bf71b4edc"
-metafile = true
+file = "mods/paladin-furniture-mod-1.5.0-forge-mc1.20.1.jar"
+hash = "c10c7f4dc7ed8e8c0c009194608c1195b52d7b1b1d19d0021b18c96bc2f17a5e"
 
 [[files]]
 file = "mods/pale-garden-backport.pw.toml"
@@ -574,9 +570,8 @@ hash = "64cf14d53ff31c4f85919a7ccef310a6ba26474b872ddaccabb7a65e6fa29e8a"
 metafile = true
 
 [[files]]
-file = "mods/skin-layers-3d.pw.toml"
-hash = "3240b7586c328d4494041cf6e04f17cc6a0cdb6ff3886f80d0e0709aaace382a"
-metafile = true
+file = "mods/skinlayers3d-forge-1.11.4-mc1.20.1.jar"
+hash = "df839af815c55fff84136136bc02868d93771f4a7fcbbf9a9f9d0e04c0d29904"
 
 [[files]]
 file = "mods/slice-and-dice.pw.toml"
