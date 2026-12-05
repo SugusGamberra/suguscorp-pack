@@ -375,7 +375,7 @@ metafile = true
 
 [[files]]
 file = "mods/kotlin-for-forge.pw.toml"
-hash = "9f9711d67d906fd15153085849669ea6f4ccac382eaece652a8a5f12cbcb1c6c"
+hash = "7ea985404ee4cc9082472c6869ec146309f526e395361b39f2f4c1a43506c41d"
 metafile = true
 
 [[files]]
