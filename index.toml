@@ -259,6 +259,10 @@ hash = "683223fe411a4ed72f70c668280097198ac34fbfc505cc221f55d3dec8e653cf"
 metafile = true
 
 [[files]]
+file = "mods/fancymenu_forge_3.11.0_MC_1.20.1.jar"
+hash = "c24fe00352e6e5ddcc8b5997d108dc1b8aa72c728612310de2c8d0f88c4c97be"
+
+[[files]]
 file = "mods/farmers-delight.pw.toml"
 hash = "349c06c50fa315e9eb618d115f7d1391062706021c645e14f86afae3109d4662"
 metafile = true
@@ -374,6 +378,10 @@ hash = "bb0259bc3b09f69f4430768d98a1c60339ca902fac89d09afefa577a282c6a73"
 metafile = true
 
 [[files]]
+file = "mods/konkrete_forge_1.8.0_MC_1.20-1.20.1.jar"
+hash = "e78686b92c3761ec26eb9d3c53efdd3d6ca77981cbd3723995e1163b7103ae0b"
+
+[[files]]
 file = "mods/kotlin-for-forge.pw.toml"
 hash = "7ea985404ee4cc9082472c6869ec146309f526e395361b39f2f4c1a43506c41d"
 metafile = true
@@ -399,6 +407,10 @@ hash = "0af5e6d226551aea13a3f7986e1b9092e9e574d696a2fad35dad2875daacc402"
 metafile = true
 
 [[files]]
+file = "mods/lightmanscurrency-1.20.1-2.3.0.6.jar"
+hash = "cf232aedaa4ac553a9e5f2bd8571a10306bfcd39aff7e689d13cb1a0de636d1e"
+
+[[files]]
 file = "mods/macaws-doors.pw.toml"
 hash = "dedd63a029e779fa904ae374de5dea1d655bb5527701fe262f8bea2a0c1d0d3d"
 metafile = true
@@ -421,6 +433,10 @@ metafile = true
 [[files]]
 file = "mods/manors_bounty-0.3.3.2-forge-1.20.1.jar"
 hash = "f88ef6bdcad83cf7a289ca5c53fd6135a366395a0879faf01a6b84f95b71ecaf"
+
+[[files]]
+file = "mods/melody_forge_1.0.3_MC_1.20.1-1.20.4.jar"
+hash = "933e2a7e79c4594f965f7f7d00b1f28a98ec2a180ad8f9f90310a266fe5cf5d8"
 
 [[files]]
 file = "mods/mermod-neoforge.pw.toml"
