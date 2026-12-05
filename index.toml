@@ -136,7 +136,7 @@ metafile = true
 
 [[files]]
 file = "mods/continuity.pw.toml"
-hash = "e9cfb7374590ca30ace54658e4196c6b2f3883b89fdaa4c2cfb124da37021a55"
+hash = "0ae05b496f582f03894fb79df446c32fb4358e12114850e5227901243f4c53f7"
 metafile = true
 
 [[files]]
@@ -241,7 +241,7 @@ metafile = true
 
 [[files]]
 file = "mods/essential-mod.pw.toml"
-hash = "7b65e17bc57b50342c8230bb552d375e3954c099e6c7cd535fffb565781edbe9"
+hash = "38d279858b68350743a2a7aea1d8b38fc76542fbd2a9522459dff967ccae404d"
 metafile = true
 
 [[files]]
@@ -281,7 +281,7 @@ metafile = true
 
 [[files]]
 file = "mods/forgified-fabric-api.pw.toml"
-hash = "b5dfc1ed07de5e850c30f4277412ee8e85e9d21c17f168bd8adf2bfa95ae664c"
+hash = "966db87105e8789bb5f2645a4e0c1aaceaaca26eb4752f7d6dfd05198a4879c1"
 metafile = true
 
 [[files]]
@@ -317,11 +317,6 @@ metafile = true
 [[files]]
 file = "mods/fzzy-config.pw.toml"
 hash = "a8ef024a2cbf9641d81eee63a2cf40e3d5d0bffb5f094ff7935257bfa91ba34b"
-metafile = true
-
-[[files]]
-file = "mods/geckoanimfix.pw.toml"
-hash = "257fd19911ae44f2de85bae921740e33e1325c22bd3c0a7f25630f402d931ee5"
 metafile = true
 
 [[files]]
@@ -366,7 +361,7 @@ metafile = true
 
 [[files]]
 file = "mods/jei.pw.toml"
-hash = "facb584eb3ea1af1fe61eb3cd5d88f68069d4293b3c1a7747dca208206601785"
+hash = "bc4fd5133b5fe416def40e66fcaf4fceaf97ebb2182481b4997689233f82d9c7"
 metafile = true
 
 [[files]]
@@ -566,7 +561,7 @@ metafile = true
 
 [[files]]
 file = "mods/sinytra-connector.pw.toml"
-hash = "64cf14d53ff31c4f85919a7ccef310a6ba26474b872ddaccabb7a65e6fa29e8a"
+hash = "c016c9878c242dda4b3540643bede57f3f9d129f62f971d517440301acb830f4"
 metafile = true
 
 [[files]]
