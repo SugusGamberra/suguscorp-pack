@@ -1,0 +1,13 @@
+name = "Essential Mod"
+filename = "Essential_1-5-2-1_forge_1-20-1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "764ce191566315f8c8726661e0f40c4676a43187"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9984576
+project-id = 546670

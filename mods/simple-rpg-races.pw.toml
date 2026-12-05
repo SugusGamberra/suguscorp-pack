@@ -1,0 +1,13 @@
+name = "Simple RPG Races"
+filename = "simpleraces-1.0.2-forge-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f61e4ba5a43a24ff2c6711e7f2d585efde3fabe8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5997114
+project-id = 1147587

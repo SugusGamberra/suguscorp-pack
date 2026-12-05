@@ -1,0 +1,13 @@
+name = "Only Hammers And Excavators"
+filename = "onlyhammersandexcavators-1.20.1-0.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f7601ddcb83a535e907f338d32b23fdfa957af01"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8837578
+project-id = 939215

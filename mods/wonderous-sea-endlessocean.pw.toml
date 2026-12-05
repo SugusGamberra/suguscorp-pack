@@ -1,0 +1,13 @@
+name = "Wonderous Sea - An Endless Ocean Adventure"
+filename = "wonderoussea-1.0.4-forge-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "bc84ec2fbcca50e174d2fce814ac068d482105a1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7485187
+project-id = 1382731
