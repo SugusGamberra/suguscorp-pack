@@ -1,6 +1,130 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/fancymenu/assets/bihover.png"
+hash = "dfad18b1d79295d395ff7ff861463f38b1bc71eb13f5757f6198c1d8015c254b"
+
+[[files]]
+file = "config/fancymenu/assets/bl03hover.png"
+hash = "a5c2b082485b9c0019421bdc0b4678b3960304e3c0b286abdb1527b8834d8e95"
+
+[[files]]
+file = "config/fancymenu/assets/bmlhover.png"
+hash = "7e4a580422557645cf444136011816212c62c74a4e5bb0b734d6198e701aada1"
+
+[[files]]
+file = "config/fancymenu/assets/bnhover.png"
+hash = "045fa38df0190b10b0c0cec29cb07fea20ba40089c39406231f59a33b139c8a1"
+
+[[files]]
+file = "config/fancymenu/assets/boton.png"
+hash = "f922e0c04a66f0a318c20a68ee1a67480c497eff4aacaa64a8330fecb8bccba9"
+
+[[files]]
+file = "config/fancymenu/assets/boton_icono.png"
+hash = "11da0c4d7b666f98347067cdb7853c20c2f12f28e16afd258ffe648c9976b757"
+
+[[files]]
+file = "config/fancymenu/assets/boton_largo_03.png"
+hash = "61d20ef84f94066e741be2ef0f1d26ab1da0a670c36c0b1e157bd6bf8e432fc7"
+
+[[files]]
+file = "config/fancymenu/assets/boton_multijugador_largo.png"
+hash = "3ad78877ceb6fe8a02c74ed1c806782addef15634e875df7e37dff4445db7561"
+
+[[files]]
+file = "config/fancymenu/assets/boton_normal_01.png"
+hash = "d40e30534a4abd674579b523c706b262fb23c5f18eceff4a77da961b70453b72"
+
+[[files]]
+file = "config/fancymenu/assets/boton_pequeno.png"
+hash = "b2b6c765418bf85ab60891568af95bc0d05ca3e7724809b82e1ee85f99fd1b5c"
+
+[[files]]
+file = "config/fancymenu/assets/bphover.png"
+hash = "4151f9e8c1312c5b2e01e17ff5b809c7dd19159024f86295a61f574193c57e12"
+
+[[files]]
+file = "config/fancymenu/assets/esclavizazion.png"
+hash = "2110536d6274dfd5439c74b2e53e212417d5fbabd8ae46c1c9e7ab1dbf5a8fcd"
+
+[[files]]
+file = "config/fancymenu/assets/splash_inauguracion.txt"
+hash = "bbaa160bea6a8027a94abdb46d2142289d6aaffe9021896cfc8af29e47b4e7d1"
+
+[[files]]
+file = "config/fancymenu/assets/splash_post_navidad.txt"
+hash = "e5e85d0e416863a4898323f26a053f9c43019f04611279d93b2afb6d69001b02"
+
+[[files]]
+file = "config/fancymenu/assets/suguscorp.png"
+hash = "e9b025d8523f1b85241f25c2a90dffd40503be1bf4be12ed8edb58d815cd849c"
+
+[[files]]
+file = "config/fancymenu/custom_gui_screens.txt"
+hash = "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880"
+
+[[files]]
+file = "config/fancymenu/customizablemenus.txt"
+hash = "9f0ada5a7f0193d2d717d1c1736f545f5235c2597213731493b97488617ebbf2"
+
+[[files]]
+file = "config/fancymenu/customization/title_screen_layout.txt"
+hash = "b46fb0923ebdaaf233a1191d813454e62828ed90c2e4ef1649991b8bd2267c59"
+
+[[files]]
+file = "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget"
+hash = "f4376005d963ff52e6a4e937e4413e539b4e08ef21c9f060df3696a236bcc14e"
+
+[[files]]
+file = "config/fancymenu/legacy_checklist.txt"
+hash = "9a25d3dc708e43eabafce5479a13c02dae15bc7f673afb2745b8b2ba48a97dc0"
+
+[[files]]
+file = "config/fancymenu/options.txt"
+hash = "01384dc21b2674b9da92596efdefb1da87e0edf160ce97e8e815f0e065f93acf"
+
+[[files]]
+file = "config/fancymenu/ui_themes/cherry_blossom.json"
+hash = "993c16664fe2d1b9e8ad107bf1c19c1dbb244729c403ed058ca2e54616dc5452"
+
+[[files]]
+file = "config/fancymenu/ui_themes/cozy_campfire.json"
+hash = "1e7505231b9d99e6315845043ce810dfc7004ce1d8f5a4ceddb4ecb96c03ac50"
+
+[[files]]
+file = "config/fancymenu/ui_themes/dark.json"
+hash = "ca080a805352af88f9cb67dd3e1714a0492d225bc3d69bab09be2285c8d84fe3"
+
+[[files]]
+file = "config/fancymenu/ui_themes/dark_high_contrast.json"
+hash = "54316a2b309ddb472b9133f8ccb8694dce9b57be6ebcfb3c2e9d1bbfdade3f26"
+
+[[files]]
+file = "config/fancymenu/ui_themes/light.json"
+hash = "a05e95f7b62f338049fe0045d9a6a50060d3aba52d5ab83ac1ed6ff55cac1153"
+
+[[files]]
+file = "config/fancymenu/ui_themes/light_high_contrast.json"
+hash = "7c96ba2f2cb4d59d20eaf88960de7a9308ce8a3460c4e1757e07c42e174ea65a"
+
+[[files]]
+file = "config/fancymenu/ui_themes/pumpkin_soup.json"
+hash = "7c6a5d5b19e53ca2f88371c2e867f51339b045697aab29864df5877a6bba9311"
+
+[[files]]
+file = "config/fancymenu/ui_themes/purple_void.json"
+hash = "fa63577441fd576ebac90ecf06b7ded376cbf80ca5103d398bc9a73a25c6c2c0"
+
+[[files]]
+file = "config/fancymenu/ui_themes/spooky_season.json"
+hash = "cfa46554bbb027efe3c2184a073ee652000acac2500cd5136764f901355ec0cd"
+
+[[files]]
+file = "config/fancymenu/user_variables.db"
+hash = "3d7d4cda73d6bde134a568ccbe4e8d2e7fbe701570012b71fa45acdb2258c823"
+
+[[files]]
 file = "mods/ad-astra-giselle-addon.pw.toml"
 hash = "66e143eaac73d23ad700cd094f387a0736be87ca02fcd0bb4cc3d291a2849a6f"
 metafile = true
