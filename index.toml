@@ -165,8 +165,13 @@ hash = "99b021bd7c20e1b0f99196942b1a32cd7ccc5e86981bf1207815d261ad0a63a1"
 metafile = true
 
 [[files]]
+file = "mods/create-dragons-plus.pw.toml"
+hash = "c1a6a538d47ce42185897da988194fcca1c1289e12611a33ee1396019513e91e"
+metafile = true
+
+[[files]]
 file = "mods/create-enchantment-industry.pw.toml"
-hash = "ea816dff722d6e892d53b9d62ab50c2231987ac3e9782e669e916c8d5a692267"
+hash = "c831fbdafcbf40aeaf1cdba58f72eb8bc794e7c893bde3e9c72473a43efa1ce0"
 metafile = true
 
 [[files]]
