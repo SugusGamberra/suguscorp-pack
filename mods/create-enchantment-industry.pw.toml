@@ -5,5 +5,5 @@ side = "both"
 [download]
 url = "https://raw.githubusercontent.com/SugusGamberra/suguscorp-pack/main/mods/create_enchantment_industry-1.4.1-for-create-6.0.8.jar"
 hash-format = "sha1"
-hash = ""
+hash = "253b76be7c97bd658d709c0a7418b8bca43c1221"
 mode = "url"

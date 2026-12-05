@@ -166,7 +166,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-enchantment-industry.pw.toml"
-hash = "7e718be2d1afafb6c62a9d9670ca497caf100e65315ac7979c1d6bd688e4768b"
+hash = "87c69dddcf2f8e7a293d696cf04de33c5e64220c9697b64aca96dd1a1e4a2c3d"
 metafile = true
 
 [[files]]
@@ -178,6 +178,10 @@ metafile = true
 file = "mods/create.pw.toml"
 hash = "9d7971a7af2ff4a96a0e5aede76f9cf8dc978da601e2754f79d6ec8631125bb9"
 metafile = true
+
+[[files]]
+file = "mods/create_enchantment_industry-1.4.1-for-create-6.0.8.jar"
+hash = "7f7889ba19518e16221b410ae4e1e9fba4c4ee1acaae85c5a3c4b866c97e6198"
 
 [[files]]
 file = "mods/cultural-delights.pw.toml"
