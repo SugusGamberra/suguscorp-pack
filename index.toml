@@ -429,6 +429,10 @@ hash = "9b2f42b54471f18c8831ee553956a21b0010487c3c48cefba5b0c5d78183f9c6"
 metafile = true
 
 [[files]]
+file = "mods/mezz_config-1.20.1-forge-0.7.1.jar"
+hash = "e7321d592293a09461f3a7dbc19d46f790c7ada63931e6f986cede87dbcbea1c"
+
+[[files]]
 file = "mods/mighty-mail.pw.toml"
 hash = "b320c2f668b8789fd4d009899c7826862934129bb49f8cfc76a8164096020dce"
 metafile = true
