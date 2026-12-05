@@ -16,10 +16,6 @@ hash = "16b7ba68b0de49eea2511bdb20d85ef694644e5e58d27865250d89c4c11e51f3"
 metafile = true
 
 [[files]]
-file = "mods/adorablehamsterpets-3.5.0-1.20.1+forge.jar"
-hash = "6ef01e2520356586d95aaf57808c2baeae209cd1334102a47159f08b81519dd9"
-
-[[files]]
 file = "mods/adorablehamsterpets-3.7.0-1.20.1+forge.jar"
 hash = "4c555289a9fc039db54be509272602092c1cf76e84f64a56f3f05c2b03c5c4a3"
 
@@ -429,10 +425,6 @@ hash = "8ee3776430187fb4d69278e645e10fefb7fe7342caee0a5861479ce25956713a"
 metafile = true
 
 [[files]]
-file = "mods/manors_bounty-0.3.2.1-forge-1.20.1.jar"
-hash = "7c5787a5c3090062c1ff4b2bf954a08a83fe73202fbd265bd853d160de50aa70"
-
-[[files]]
 file = "mods/manors_bounty-0.3.3.2-forge-1.20.1.jar"
 hash = "f88ef6bdcad83cf7a289ca5c53fd6135a366395a0879faf01a6b84f95b71ecaf"
 
@@ -500,17 +492,9 @@ file = "mods/onlyhammersandexcavators-1.20.1-0.8.jar"
 hash = "2b2d52c7f3b977db0896e153598b59b82c3a04dd09f682e7fa71afc05726425a"
 
 [[files]]
-file = "mods/onlyhammersandexcavators-com.blocklegend001.jar"
-hash = "83142e94576b1ebbf9d01df026bfdcbfc01e968c276bfc5e3cc177418bcdffbf"
-
-[[files]]
 file = "mods/packet-fixer.pw.toml"
 hash = "c1629f045dd324a286871a1d2503bb0cf22cdb8a354da2d07dc7cef3e9afcada"
 metafile = true
-
-[[files]]
-file = "mods/paladin-furniture-mod-1.4.4-forge-mc1.20.1.jar"
-hash = "b81fbaee895cffb109c2a3c2c98f19317eaf04aa72f8bfb11037bde712baa45b"
 
 [[files]]
 file = "mods/paladin-furniture-mod-1.5.0-forge-mc1.20.1.jar"
