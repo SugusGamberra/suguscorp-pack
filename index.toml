@@ -146,7 +146,7 @@ metafile = true
 
 [[files]]
 file = "mods/corpse-x-cosmetic-armor-reworked-compat.pw.toml"
-hash = "d9b35e74545f255a4515a3a815b32be3fe0d10095da07630709ba9f81c6acb8e"
+hash = "708fddf7e67f8b5d858e0ab4b0650b9ef5390cb971682037a84291c3d83c5595"
 metafile = true
 
 [[files]]
@@ -166,7 +166,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-enchantment-industry.pw.toml"
-hash = "f184dc66d7b608a1c19ba9ab756fb7a21a4f7e083fbb742fe6889f162f18c50d"
+hash = "c831fbdafcbf40aeaf1cdba58f72eb8bc794e7c893bde3e9c72473a43efa1ce0"
 metafile = true
 
 [[files]]
@@ -231,7 +231,7 @@ metafile = true
 
 [[files]]
 file = "mods/embeddium.pw.toml"
-hash = "a1575677daaaf6ea6dac12e5a10073e34025e5ca2c35b6d36ad4a5a0edbc0e82"
+hash = "a74b2d65c286896335b454f61f18be630d0f13767626ebb118584907d1d37112"
 metafile = true
 
 [[files]]
@@ -560,7 +560,7 @@ metafile = true
 
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
-hash = "9513ac09c89048e99b836510845da11933a7fd6cbd9cfa50073d3b0b31faa98f"
+hash = "d60416f1a6142500481b322d3376c1f9661ab276d47bbef799e3920b9411c1a0"
 metafile = true
 
 [[files]]
@@ -649,5 +649,5 @@ metafile = true
 
 [[files]]
 file = "mods/yuushya-townscape.pw.toml"
-hash = "c815fcb52ea1d8245cfb3d1efc8926e291e74cacea2b761c4272bdaffefbd78d"
+hash = "06bdf7a72751fcdfe0b6f517f9c497bb25045663994359e84c9ba9817d26625b"
 metafile = true
