@@ -166,7 +166,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-enchantment-industry.pw.toml"
-hash = "c831fbdafcbf40aeaf1cdba58f72eb8bc794e7c893bde3e9c72473a43efa1ce0"
+hash = "ea816dff722d6e892d53b9d62ab50c2231987ac3e9782e669e916c8d5a692267"
 metafile = true
 
 [[files]]
@@ -252,11 +252,6 @@ metafile = true
 [[files]]
 file = "mods/exposure.pw.toml"
 hash = "683223fe411a4ed72f70c668280097198ac34fbfc505cc221f55d3dec8e653cf"
-metafile = true
-
-[[files]]
-file = "mods/fairy-lights.pw.toml"
-hash = "9509bb09e304b3b36ba1947de0cb0e1b079d378636743724511e7f226a896f83"
 metafile = true
 
 [[files]]
