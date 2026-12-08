@@ -658,6 +658,10 @@ hash = "d9986c3798db028db0e1ab30851f7fab87ce12094448685ef7c4ba64374cbfa0"
 metafile = true
 
 [[files]]
+file = "mods/puppypaws-1.20.1-1.0.2.jar"
+hash = "740c882db421d3ff0f3df9e2d61f77bf2d68da518e05c029673baa886fcfe34d"
+
+[[files]]
 file = "mods/resourceful-config.pw.toml"
 hash = "e242387207a2538b5ccb55697174c65e549e1eb2fef9da37e1ad3734e0372b65"
 metafile = true
