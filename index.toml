@@ -781,6 +781,10 @@ hash = "4bbb339934e6c74bc6129359abe75464f4652defffa6ae28624fbc3d1916c614"
 metafile = true
 
 [[files]]
+file = "mods/weatherglass-0.6.2-1.20.1-forge.jar"
+hash = "2c58e2b6386d93ffd93b8086a9ddc2e8a81c89c49cdefcd9fd4dd17cd75de615"
+
+[[files]]
 file = "mods/wonderous-sea-endlessocean.pw.toml"
 hash = "b82f741459ede9b41e9d8e9a723d7ab7ca71a9dd5618942387c49e1afbdd4c13"
 metafile = true
