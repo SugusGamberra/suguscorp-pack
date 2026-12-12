@@ -125,6 +125,18 @@ file = "config/fancymenu/user_variables.db"
 hash = "3d7d4cda73d6bde134a568ccbe4e8d2e7fbe701570012b71fa45acdb2258c823"
 
 [[files]]
+file = "mods/Ecliptic-Seasons-1.20.1-forge-0.15.5-all.jar"
+hash = "7eded9d964f2450087e6f92ff4f8cff7092ec4eed7e47b1870ef115a46aee93a"
+
+[[files]]
+file = "mods/Icarus-Additions-1.0.1.jar"
+hash = "c7893c6a800a727f71bd559e574eebdd37e961b4b51b73652395884eb42f5b15"
+
+[[files]]
+file = "mods/Icarus-Forge-2.14.1.jar"
+hash = "4557de34bf3f539f77783829367fb4e9c7fd4c6e7d5eab1f49307de1dcb83b34"
+
+[[files]]
 file = "mods/ad-astra-giselle-addon.pw.toml"
 hash = "66e143eaac73d23ad700cd094f387a0736be87ca02fcd0bb4cc3d291a2849a6f"
 metafile = true
@@ -247,6 +259,10 @@ metafile = true
 file = "mods/comforts.pw.toml"
 hash = "58bf97ca61f74ea9a540f6e6090aef631155748c49b83a7a338b34d8dece9109"
 metafile = true
+
+[[files]]
+file = "mods/common-networking-forge-1.0.6-1.20.1.jar"
+hash = "aefb6ce6c0eb24f2bb76f46d680dd357f0748dae31456f3860bd6cc5d4ab4490"
 
 [[files]]
 file = "mods/configured.pw.toml"
