@@ -539,14 +539,13 @@ hash = "b34701d3da401439c771485aed4b2d00212fc9e981e8adac0af6270891f5bd65"
 metafile = true
 
 [[files]]
-file = "mods/lets-do-candlelight.pw.toml"
-hash = "13a3bbcaee8af268eb4727fa0874fcfe95b06e2b3918d51a6ad3ea114854839b"
-metafile = true
-
-[[files]]
 file = "mods/lets-do-farm-charm.pw.toml"
 hash = "0af5e6d226551aea13a3f7986e1b9092e9e574d696a2fad35dad2875daacc402"
 metafile = true
+
+[[files]]
+file = "mods/letsdo-candlelight-forge-1.2.13.jar"
+hash = "9cb6e8f5b03e2d11759a7d6da9ebd4368fcc162596bead916af668760e90b80b"
 
 [[files]]
 file = "mods/lightmanscurrency-1.20.1-2.3.0.6.jar"
