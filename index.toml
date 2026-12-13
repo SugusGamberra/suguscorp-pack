@@ -544,8 +544,8 @@ hash = "0af5e6d226551aea13a3f7986e1b9092e9e574d696a2fad35dad2875daacc402"
 metafile = true
 
 [[files]]
-file = "mods/letsdo-candlelight-forge-1.2.13.jar"
-hash = "9cb6e8f5b03e2d11759a7d6da9ebd4368fcc162596bead916af668760e90b80b"
+file = "mods/letsdo-candlelight-forge-2.0.5.jar"
+hash = "6c384737ebc26a0efb50a0688e4ff38f59bce9db30c4b61dcbb1118095b34688"
 
 [[files]]
 file = "mods/lightmanscurrency-1.20.1-2.3.0.6.jar"
