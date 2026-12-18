@@ -363,6 +363,10 @@ hash = "2aa8e99103e73af719667f2c03ab4380b1febed92cce4724aff8a5ec0e3cafea"
 metafile = true
 
 [[files]]
+file = "mods/dressmycat-forge-1.20.1-1.1.5.jar"
+hash = "5dab8af317e0bfc061592f2b644475bb4a51a891af7c7342f3e77b73dd18b617"
+
+[[files]]
 file = "mods/dusty-decorations.pw.toml"
 hash = "3183bb19f4902f453787a712c3bd9da2b625a81b507a3c8349a0b368eec80988"
 metafile = true
