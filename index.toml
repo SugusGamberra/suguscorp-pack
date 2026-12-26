@@ -126,7 +126,7 @@ hash = "3d7d4cda73d6bde134a568ccbe4e8d2e7fbe701570012b71fa45acdb2258c823"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
-hash = "9b803afc059c78d24a1fd4e75c8d68d78ccf9a17930f17103882d3a1da6be507"
+hash = "05e741080dfb5374135ebf5b6d4119612d5d4ebdf357dc73f6064d2f39a06889"
 
 [[files]]
 file = "mods/Ecliptic-Seasons-1.20.1-forge-0.15.5-all.jar"

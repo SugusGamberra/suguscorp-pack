@@ -20,28 +20,28 @@
   "pack_overrides": {
     "file/Mizuno-Better-Flowers-Leaves-2.7.zip": {
       "default_position": "TOP",
-      "fixed_position": false,
-      "required": false
+      "fixed_position": true,
+      "required": true
     },
     "file/Mizunos 16 Craft JE_1.20.1-1.0_230720.zip": {
       "default_position": "TOP",
-      "fixed_position": false,
-      "required": false
+      "fixed_position": true,
+      "required": true
     },
     "file/Mizuno-Connected-Texture-2.8.zip": {
       "default_position": "TOP",
-      "fixed_position": false,
-      "required": false
+      "fixed_position": true,
+      "required": true
     },
     "continuity:glass_pane_culling_fix": {
       "default_position": "TOP",
-      "fixed_position": false,
-      "required": false
+      "fixed_position": true,
+      "required": true
     },
     "file/Mizuno-s-Connected-Glass-1.6.zip": {
       "default_position": "TOP",
-      "fixed_position": false,
-      "required": false
+      "fixed_position": true,
+      "required": true
     }
   }
 }
