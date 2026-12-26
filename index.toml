@@ -133,6 +133,10 @@ file = "mods/Ecliptic-Seasons-1.20.1-forge-0.15.5-all.jar"
 hash = "7eded9d964f2450087e6f92ff4f8cff7092ec4eed7e47b1870ef115a46aee93a"
 
 [[files]]
+file = "mods/GuardRibbits-1.20.1-Forge-1.0.7.jar"
+hash = "04d1dd24d82ce5a09139fd5568383616b9f3bbc43742d820b077f39c5634def2"
+
+[[files]]
 file = "mods/Icarus-Additions-1.0.1.jar"
 hash = "c7893c6a800a727f71bd559e574eebdd37e961b4b51b73652395884eb42f5b15"
 
@@ -141,8 +145,32 @@ file = "mods/Icarus-Forge-2.14.1.jar"
 hash = "4557de34bf3f539f77783829367fb4e9c7fd4c6e7d5eab1f49307de1dcb83b34"
 
 [[files]]
+file = "mods/Incendium_1.20.x_v5.3.5.jar"
+hash = "96068e4d66ea503efebb1e31d28c2d6ce85db749049463cab9f799c8c0ae1e75"
+
+[[files]]
+file = "mods/MoogsEndStructures-universal-1.20-2.2.0.jar"
+hash = "87e5e02abd1ff42ae067914438aed273a21d21160036dd6eaa0b7213cbaf5c3b"
+
+[[files]]
+file = "mods/Nullscape_1.20.x_v1.2.8.jar"
+hash = "32ccc5beb6ad0215e06082620903e1825a1b0df51777f3f31801b4a17e6ebcc5"
+
+[[files]]
 file = "mods/ResourcePackOverrides-v8.0.3-1.20.1-Forge.jar"
 hash = "fb4fa22fdc88524c93ced408a4913283e4fc07349e9ebae3dd5ea9f7599e66f6"
+
+[[files]]
+file = "mods/Ribbits-1.20.1-Forge-3.0.5.jar"
+hash = "e04aa665df7e96844fe8833f29cc343feefac8ad7b949399d7b4a60475123e2b"
+
+[[files]]
+file = "mods/SimplyTooltips-forge-0.1.5-1.20.1.jar"
+hash = "a50357b4982132522f48afc6fa625c453359390f8180e4c72f6288ecd46dee3c"
+
+[[files]]
+file = "mods/YungsApi-1.20-Forge-4.0.6.jar"
+hash = "101c30d01d0cf9d86190f578eb1e43bd06b64092e95662a00ef52946f472c7b1"
 
 [[files]]
 file = "mods/ad-astra-giselle-addon.pw.toml"
@@ -291,6 +319,10 @@ metafile = true
 file = "mods/cooking-for-blockheads.pw.toml"
 hash = "26fbb7d509cbad0d533bfa622714e64db3db298cd123fd68ff4ccf0f3b40345e"
 metafile = true
+
+[[files]]
+file = "mods/coolrain-1.20.1-Forge-1.0.3.jar"
+hash = "a8183b429b7a15b876b83256ab7a5038175936f7074f0ff78535016f49b18a2e"
 
 [[files]]
 file = "mods/corpse.pw.toml"
@@ -564,6 +596,10 @@ file = "mods/lightmanscurrency-1.20.1-2.3.0.6.jar"
 hash = "cf232aedaa4ac553a9e5f2bd8571a10306bfcd39aff7e689d13cb1a0de636d1e"
 
 [[files]]
+file = "mods/lootr-forge-1.20-0.7.36.95.jar"
+hash = "03921b370e84c40bf9d24fb8d202f79b4b69a51721440312bee22f9675904583"
+
+[[files]]
 file = "mods/macaws-doors.pw.toml"
 hash = "dedd63a029e779fa904ae374de5dea1d655bb5527701fe262f8bea2a0c1d0d3d"
 metafile = true
@@ -633,6 +669,10 @@ metafile = true
 file = "mods/mushroom-quest.pw.toml"
 hash = "e83824f65112f44894aa5090847f919b73c81a151e8d21447a106a6003877d64"
 metafile = true
+
+[[files]]
+file = "mods/mythicmounts-20.1-7.4.2-forge.jar"
+hash = "86beb8e6745b8f778f054b12f3db64a053f20a4d9ea03bfb1550cb9e98ea57e3"
 
 [[files]]
 file = "mods/natures-compass.pw.toml"
@@ -731,6 +771,10 @@ hash = "d60416f1a6142500481b322d3376c1f9661ab276d47bbef799e3920b9411c1a0"
 metafile = true
 
 [[files]]
+file = "mods/simplyswords-forge-neoforge-1.70.2-1.20.1.jar"
+hash = "642e385ffda914f1b9411f0a457fe5fb5e05aa160dc44392dec9a549c2bcec21"
+
+[[files]]
 file = "mods/sinytra-connector.pw.toml"
 hash = "c016c9878c242dda4b3540643bede57f3f9d129f62f971d517440301acb830f4"
 metafile = true
@@ -792,6 +836,10 @@ metafile = true
 file = "mods/tree-harvester.pw.toml"
 hash = "d7e64d2c5b823e8115b62c3d68deeafa1fa77a2624c5eb1ebf17251fe14de507"
 metafile = true
+
+[[files]]
+file = "mods/useful_ribbits-1.0.2-forge-1.20.1.jar"
+hash = "2b56007a985b162477113bb2ea1776d9ce2ce602886ea21a88d8b2500d2ded5d"
 
 [[files]]
 file = "mods/waystones.pw.toml"
