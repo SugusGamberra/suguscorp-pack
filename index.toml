@@ -642,11 +642,6 @@ hash = "57f6793fdca748db18eb33a34344f68804e881af07c5e032073d8b33ee683a54"
 metafile = true
 
 [[files]]
-file = "mods/oculus.pw.toml"
-hash = "200f79b635a087841698c85ac7028f0a1fac2cc4ffae1d59ff3f07a94abfe70e"
-metafile = true
-
-[[files]]
 file = "mods/onlyhammersandexcavators-1.20.1-0.8.jar"
 hash = "2b2d52c7f3b977db0896e153598b59b82c3a04dd09f682e7fa71afc05726425a"
 
