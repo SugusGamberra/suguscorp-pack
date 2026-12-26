@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "failed_reloads_per_session": 5,
+  "default_packs": [
+    "vanilla",
+    "serilum_mod_translations",
+    "pfm-asset-resources",
+    "mod_resources",
+    "Moonlight Mods Dynamic Assets",
+    "fabric",
+    "file/Mizuno-Better-Flowers-Leaves-2.7.zip",
+    "file/Mizunos 16 Craft JE_1.20.1-1.0_230720.zip",
+    "file/Mizuno-Connected-Texture-2.8.zip",
+    "continuity:glass_pane_culling_fix",
+    "file/Mizuno-s-Connected-Glass-1.6.zip"
+  ],
+  "default_overrides": {
+    "force_compatible": true
+  },
+  "pack_overrides": {
+    "file/Mizuno-Better-Flowers-Leaves-2.7.zip": {
+      "default_position": "TOP",
+      "fixed_position": false,
+      "required": false
+    },
+    "file/Mizunos 16 Craft JE_1.20.1-1.0_230720.zip": {
+      "default_position": "TOP",
+      "fixed_position": false,
+      "required": false
+    },
+    "file/Mizuno-Connected-Texture-2.8.zip": {
+      "default_position": "TOP",
+      "fixed_position": false,
+      "required": false
+    },
+    "continuity:glass_pane_culling_fix": {
+      "default_position": "TOP",
+      "fixed_position": false,
+      "required": false
+    },
+    "file/Mizuno-s-Connected-Glass-1.6.zip": {
+      "default_position": "TOP",
+      "fixed_position": false,
+      "required": false
+    }
+  }
+}

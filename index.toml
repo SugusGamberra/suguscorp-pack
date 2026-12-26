@@ -125,6 +125,10 @@ file = "config/fancymenu/user_variables.db"
 hash = "3d7d4cda73d6bde134a568ccbe4e8d2e7fbe701570012b71fa45acdb2258c823"
 
 [[files]]
+file = "config/resourcepackoverrides.json"
+hash = "9b803afc059c78d24a1fd4e75c8d68d78ccf9a17930f17103882d3a1da6be507"
+
+[[files]]
 file = "mods/Ecliptic-Seasons-1.20.1-forge-0.15.5-all.jar"
 hash = "7eded9d964f2450087e6f92ff4f8cff7092ec4eed7e47b1870ef115a46aee93a"
 
@@ -135,6 +139,10 @@ hash = "c7893c6a800a727f71bd559e574eebdd37e961b4b51b73652395884eb42f5b15"
 [[files]]
 file = "mods/Icarus-Forge-2.14.1.jar"
 hash = "4557de34bf3f539f77783829367fb4e9c7fd4c6e7d5eab1f49307de1dcb83b34"
+
+[[files]]
+file = "mods/ResourcePackOverrides-v8.0.3-1.20.1-Forge.jar"
+hash = "fb4fa22fdc88524c93ced408a4913283e4fc07349e9ebae3dd5ea9f7599e66f6"
 
 [[files]]
 file = "mods/ad-astra-giselle-addon.pw.toml"
@@ -818,3 +826,19 @@ metafile = true
 file = "mods/yuushya-townscape.pw.toml"
 hash = "06bdf7a72751fcdfe0b6f517f9c497bb25045663994359e84c9ba9817d26625b"
 metafile = true
+
+[[files]]
+file = "resourcepacks/Mizuno-Better-Flowers-Leaves-2.7.zip"
+hash = "d485af23d1bbcb439eac2fd4a5dddd98d3930bca8e6272ff3974e20fcc449d44"
+
+[[files]]
+file = "resourcepacks/Mizuno-Connected-Texture-2.8.zip"
+hash = "d887df7c3068bacbfeeba9ba52bf0b66923845916e0e8bbfeb95e06f501dd623"
+
+[[files]]
+file = "resourcepacks/Mizuno-s-Connected-Glass-1.6.zip"
+hash = "f3af869aa2d4daa1e90ab6e662f062843d6168acecc5ada7fe223275fda3b0fd"
+
+[[files]]
+file = "resourcepacks/Mizunos 16 Craft JE_1.20.1-1.0_230720.zip"
+hash = "e4387bbb996a7e582680a99ce4a13633c100d6a88acc6210b868a6c43621cea1"
