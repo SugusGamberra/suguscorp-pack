@@ -126,7 +126,7 @@ hash = "3d7d4cda73d6bde134a568ccbe4e8d2e7fbe701570012b71fa45acdb2258c823"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
-hash = "05e741080dfb5374135ebf5b6d4119612d5d4ebdf357dc73f6064d2f39a06889"
+hash = "0bcd6421e0cdb787dc537f109df75933b961646949e33aad6d47dc1855161632"
 
 [[files]]
 file = "mods/Ecliptic-Seasons-1.20.1-forge-0.15.5-all.jar"
@@ -542,6 +542,10 @@ metafile = true
 file = "mods/incapacitated.pw.toml"
 hash = "66bd67ca05f78837a1a653ac1ea5cf03ea527a75a0d82861eb81ea3fc4be2379"
 metafile = true
+
+[[files]]
+file = "mods/islandwaves-forge-1.20.1-0.1.19.jar"
+hash = "bd6f4450977360cb440f3554764941a2f113824330a469ba0cacb713d31e5a8e"
 
 [[files]]
 file = "mods/jade.pw.toml"

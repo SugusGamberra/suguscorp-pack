@@ -8,7 +8,6 @@
     "mod_resources",
     "Moonlight Mods Dynamic Assets",
     "fabric",
-    "file/Mizuno-Better-Flowers-Leaves-2.7.zip",
     "file/Mizunos 16 Craft JE_1.20.1-1.0_230720.zip",
     "file/Mizuno-Connected-Texture-2.8.zip",
     "continuity:glass_pane_culling_fix",
@@ -20,8 +19,8 @@
   "pack_overrides": {
     "file/Mizuno-Better-Flowers-Leaves-2.7.zip": {
       "default_position": "TOP",
-      "fixed_position": true,
-      "required": true
+      "fixed_position": false,
+      "required": false
     },
     "file/Mizunos 16 Craft JE_1.20.1-1.0_230720.zip": {
       "default_position": "TOP",
